@@ -1,0 +1,67 @@
+I pick and choose from these few processes, depending on the product and goals.
+
+### [dschool](http://dschool.stanford.edu/dgift/) Design Thinking stages
+- Empathize
+- Define
+- Ideate
+- Prototype
+- Test
+
+### Designlab recommended Design Thinking activities
+####Empathy
+- Research Plan
+- Contextual Inquiry
+- Diary Studies
+- Customer Interviews
+- Customer Surveys
+- Eavesdropping
+
+####Define
+- Empathy Map
+- Tensions, Contradictions, and Surprise Map
+- Personas
+- Empathy Map
+- Existing Storyboard
+- Customer Journey Map
+- Heuristic Review
+- Feature Matrix
+- SWOT Analysis
+- Competitor Analysis
+- POV Statements
+- How Might We
+
+####Ideate
+- Brainstorm
+- Potential Storyboard
+- Crazy Eights
+
+####Prototype
+- Learning Canvas
+- Adjusted Storyboard
+- Landing Page Creation
+
+####Test
+- Storyboard Playback
+- Online Concept Testing
+- Storyboard review
+- Landing Page Testing
+
+### Full Product Development Process
+This process is in a rough order. It's meant to be more cyclical, than appears the list here. Feedback gets repeated after concepts, prototypes, and development.
+- Ideation
+- Research
+- Pitch
+- Validation
+- Concepts
+- Feedback<br /><br />
+- Product Strategy
+- Technical Strategy
+- Wireframes
+- Prototype
+- Feedback<br /><br />
+- Develop
+- Test
+- Release
+- Feedback<br /><br />
+- Analyse
+- Repeat
