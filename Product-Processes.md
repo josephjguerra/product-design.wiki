@@ -65,3 +65,11 @@ This process is in a rough order. It's meant to be more cyclical, than appears t
 - Feedback<br /><br />
 - Analyse
 - Repeat
+
+### MVP Mountain by [Evan Kimbrell](https://twitter.com/evankimbrell)
+- Sniff test	
+- Competitive analysis
+- Customer interviews
+- Basic pitch experiment
+- Complex pitch experiment
+- Build the MVP
