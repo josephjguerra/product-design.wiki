@@ -66,10 +66,21 @@ This process is in a rough order. It's meant to be more cyclical, than appears t
 - Analyse
 - Repeat
 
-### MVP Mountain by [Evan Kimbrell](https://twitter.com/evankimbrell)
-- Sniff test	
+### MVP Mountain by [Evan Kimbrell](https://twitter.com/evankimbrell)'s [1-day MVP](https://www.udemy.com/1-day-mvp-find-the-right-idea-and-build-a-demo-in-1-day)
+- Sniff test
+  - Idea chart
+  - Hypothesis
+  - Riskiest assumption
+  - Minimum criteria for success
+  - Does, Solves, Who Chart
+  - 3 customer target list
+  - Customer segmentation map 
+  - User personas
 - Competitive analysis
+  - Competitors list
+  - 7 criteria for judgement
 - Customer interviews
+  - Hitlist
 - Basic pitch experiment
 - Complex pitch experiment
 - Build the MVP
