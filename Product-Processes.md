@@ -20,7 +20,6 @@ I pick and choose from these few processes, depending on the product and goals.
 - Empathy Map
 - Tensions, Contradictions, and Surprise Map
 - Personas
-- Empathy Map
 - Existing Storyboard
 - Customer Journey Map
 - Heuristic Review
