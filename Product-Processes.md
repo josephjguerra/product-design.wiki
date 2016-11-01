@@ -72,15 +72,19 @@ This process is in a rough order. It's meant to be more cyclical, than appears t
   - Hypothesis
   - Riskiest assumption
   - Minimum criteria for success
-  - Does, Solves, Who Chart
+  - Does, Solves, Who chart
   - 3 customer target list
   - Customer segmentation map 
   - User personas
 - Competitive analysis
   - Competitors list
-  - 7 criteria for judgement
+  - 7 criteria for judgement narrative
+  - Red or blue oceans
 - Customer interviews
-  - Hitlist
+  - Potential interviewees list
+  - Email / ad introduction
+  - Interviews (problems and reactions)
+  - Post interview analysis
 - Basic pitch experiment
 - Complex pitch experiment
 - Build the MVP
