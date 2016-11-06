@@ -85,5 +85,11 @@ This process is in a rough order. It's meant to be more cyclical, than appears t
   - Interviews (problems and reactions)
   - Post interview analysis
 - Basic pitch experiment
+  - Landing page
+  - Headline
+  - Call to action
+  - Features and benefits
+  - 100 visitors and quantitative feedback
+  - Signup follow-up qualitative feedback
 - Complex pitch experiment
 - Build the MVP
