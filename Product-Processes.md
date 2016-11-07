@@ -92,4 +92,15 @@ This process is in a rough order. It's meant to be more cyclical, than appears t
   - 100 visitors and quantitative feedback
   - Signup follow-up qualitative feedback
 - Complex pitch experiment
+  - Social proof
+  - Credibility
+  - FAQs
+  - Risk reversal
+  - A/B testing
+  - Facebook ads
+  - Google ads
 - Build the MVP
+  - Feature list
+  - Baseboard
+  - Legos
+  - Glue
