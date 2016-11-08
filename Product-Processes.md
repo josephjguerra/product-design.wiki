@@ -104,3 +104,7 @@ This process is in a rough order. It's meant to be more cyclical, than appears t
   - Baseboard
   - Legos
   - Glue
+- Monitor
+  - Fulfill
+  - Feedback
+  - Iterate
