@@ -67,7 +67,7 @@ This process is in a rough order. It's meant to be more cyclical, than appears t
 
 ### MVP Mountain by [Evan Kimbrell](https://twitter.com/evankimbrell)'s [1-day MVP](https://www.udemy.com/1-day-mvp-find-the-right-idea-and-build-a-demo-in-1-day)
 
-A great process for lean validating and testing MVPs. No coding.
+A great process for lean validating and building MVPs. No coding.
 
 - Sniff test
   - Idea chart
