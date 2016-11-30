@@ -1,39 +1,32 @@
 These are my preferred resources. I followed this curriculum to learn front-end development and design principles.
 
-### Treehouse
+### [Treehouse](https://teamtreehouse.com)
 - Design Foundations
 - Aesthetics Foundations
 - Usability Foundations
 - UX Basics
 - Usability Testing
 - Scrum Basics
-- Web Typography
-- Logo Design Basics
-- Brand Identity Basics
 - Sketch Basics
-- Photoshop Foundations
-- Illustrator for Web Design
 - How to Make a Website
 - CSS Basics
-- Sass Basics
 - Git Basics
 
-###Codecademy
+###[Codecademy](https://www.codecademy.com)
 - Make a Website
 - Make an Interactive website
 - HTML + CSS
 - jQuery
 - JavaScript
 - Learn Command Line
-- Learn Sass
-- Learn AngularJS
 
-###Code School
+###[Code School](https://www.codeschool.com/)
 - Fundamentals of Design
 - The Elements of Web Design
 - Try Git
 - Discover DevTools
 
-###Designlab
+###[Designlab](http://trydesignlab.com/)
 - Design 101
 - UX Research
+- Interaction Design
