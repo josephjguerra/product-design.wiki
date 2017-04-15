@@ -12,7 +12,7 @@ These are my preferred resources. I followed this curriculum to learn front-end 
 - CSS Basics
 - Git Basics
 
-###[Codecademy](https://www.codecademy.com)
+### [Codecademy](https://www.codecademy.com)
 - Make a Website
 - Make an Interactive website
 - HTML + CSS
@@ -20,13 +20,13 @@ These are my preferred resources. I followed this curriculum to learn front-end 
 - JavaScript
 - Learn Command Line
 
-###[Code School](https://www.codeschool.com/)
+### [Code School](https://www.codeschool.com/)
 - Fundamentals of Design
 - The Elements of Web Design
 - Try Git
 - Discover DevTools
 
-###[Designlab](http://trydesignlab.com/)
+### [Designlab](http://trydesignlab.com/)
 - Design 101
 - UX Research
 - Interaction Design
