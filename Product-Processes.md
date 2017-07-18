@@ -8,7 +8,7 @@ I pick and choose from these few processes, depending on the product and goals.
 - Test
 
 ### Designlab recommended Design Thinking activities
-####Empathy
+#### Empathy
 - Research Plan
 - Contextual Inquiry
 - Diary Studies
@@ -16,7 +16,7 @@ I pick and choose from these few processes, depending on the product and goals.
 - Customer Surveys
 - Eavesdropping
 
-####Define
+#### Define
 - Empathy Map
 - Tensions, Contradictions, and Surprise Map
 - Personas
@@ -29,17 +29,17 @@ I pick and choose from these few processes, depending on the product and goals.
 - POV Statements
 - How Might We
 
-####Ideate
+#### Ideate
 - Brainstorm
 - Potential Storyboard
 - Crazy Eights
 
-####Prototype
+#### Prototype
 - Learning Canvas
 - Adjusted Storyboard
 - Landing Page Creation
 
-####Test
+#### Test
 - Storyboard Playback
 - Online Concept Testing
 - Storyboard review
