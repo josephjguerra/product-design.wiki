@@ -1,4 +1,4 @@
-I'm Joseph J Guerra, a Product Manager at MapAnything and Team Luna. I'm interested in maps, telematics, front-end development, and design.
+I'm Joseph J Guerra, a Product Manager at [MapAnything](http://mapanything.com/) and [Team Luna](http://teamluna.co/). I'm interested in maps, telematics, front-end development, and design.
 
 I'm learning design. This is my collection of resources, summaries, and thoughts.
 
@@ -6,7 +6,7 @@ This is just as much for me, as for others, who find it useful.
 
 Tweet me [@josephjguerra](https://twitter.com/josephjguerra) to talk about it.
 
-##Background
+## Background
 
 When I say design, I mean design as a problem solving method. I mean design strategy, design thinking, user research, user experience, product management, and technical team leadership. I also mean graphic and aesthetic design, but those interest me less. 
 
@@ -14,7 +14,7 @@ I like to combine learning design with front-end web development. Knowing some H
 
 I'm on various teams who build digital (and physical) products. Most for small businesses and the local community. I still have plenty to learn. This is the place to capture that progress.
 
-##Ideas (contents and backlog)
+## Ideas (contents and backlog)
 - curriculum
 - resources, links, articles, blogs
 - methods
