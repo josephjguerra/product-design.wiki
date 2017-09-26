@@ -45,6 +45,28 @@ I pick and choose from these few processes, depending on the product and goals.
 - Storyboard review
 - Landing Page Testing
 
+### Designlab recommended Interaction Design activities
+
+#### Kickoff
+- Business and User Goals
+- Competitive Analysis
+- Context of Use Scenarios
+
+#### Information Architecture
+- Card Sort
+- Sitemap
+
+#### User Flow
+- Holistic User Flow
+- Decision Tree
+- Heuristic Review
+
+#### Prototypes
+- UI Requirements
+- Sketches
+- Wireframes
+- Functional Prototype
+
 ### Full Product Development Process
 This process is in a rough order. It's meant to be more cyclical, than appears the list here. Feedback gets repeated after concepts, prototypes, and development.
 - Ideation
