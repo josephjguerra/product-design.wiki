@@ -53,6 +53,7 @@ I pick and choose from these few processes, depending on the product and goals.
 - Context of Use Scenarios
 
 #### Information Architecture
+- Content Inventory
 - Card Sort
 - Sitemap
 
