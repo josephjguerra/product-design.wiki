@@ -134,3 +134,12 @@ A great process for lean validating and building MVPs. No coding.
   - Fulfill
   - Feedback
   - Iterate
+
+### Launching Products & Side Projects by [Ben Tossell](https://twitter.com/bentossell)'s [non-technical guide](https://medium.com/startup-grind/the-non-technical-guide-to-launching-products-side-projects-1c5a9562fdb3)
+
+- Idea
+- Talk to people
+- Mockups
+- Decide the best
+- Build
+- Launch
