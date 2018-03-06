@@ -1,4 +1,4 @@
-I'm Joseph J Guerra, a Product Manager at [MapAnything](http://mapanything.com/) and [Team Luna](http://teamluna.co/). I'm interested in maps, telematics, front-end development, and design.
+I'm Joe, a Product Manager at [MapAnything](http://mapanything.com/) and [Team Luna](http://teamluna.co/). Interested in maps, telematics, blockchain, and design.
 
 I'm learning design. This is my collection of resources, summaries, and thoughts.
 
