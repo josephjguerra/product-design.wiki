@@ -143,3 +143,11 @@ A great process for lean validating and building MVPs. No coding.
 - Decide the best
 - Build
 - Launch
+
+### [Makebook.io](https://makebook.io/) by [Pieter Levels](https://levels.io/)
+- Idea
+- Build
+- Launch
+- Grow
+- Monetize
+- Automate
