@@ -5,6 +5,8 @@ These are my preferred resources. I followed this curriculum to learn front-end 
 - Aesthetics Foundations
 - Usability Foundations
 - UX Basics
+- Intro to Product Design
+- Design Thinking
 - Usability Testing
 - Scrum Basics
 - Sketch Basics
