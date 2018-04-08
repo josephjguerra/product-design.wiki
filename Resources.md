@@ -11,3 +11,4 @@ I found these resources handy:
 - [Awesome Design](https://github.com/gztchan/awesome-design) - huge list of design resources
 - [Crew blog](https://crew.co/blog/)
 - [Google Ventures Design Sprint](http://www.gv.com/sprint/)
+- [speaking.io](https://speaking.io/)
