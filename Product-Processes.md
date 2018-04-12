@@ -1,4 +1,4 @@
-I pick and choose from these few processes, depending on the product and goals.
+I pick and choose from these processes, depending on the product and goals.
 
 ### [dschool](http://dschool.stanford.edu/dgift/) Design Thinking stages
 - Empathize
@@ -151,3 +151,44 @@ A great process for lean validating and building MVPs. No coding.
 - Grow
 - Monetize
 - Automate
+
+### The D's
+- Discover
+- Define
+- Design
+- Deliver
+- Data
+
+### Google [Design Sprint](https://designsprintkit.withgoogle.com/methods/)
+- Understand
+  - How Might We (HMW)
+  - Lightning Talks
+  - Affinity Mapping
+  - HMW Voting
+  - User Journey Mapping
+  - User Interviews
+  - Empathy Building
+  - Success Metrics
+- Sketch
+  - Comparable Problem
+  - Note Taking
+  - Crazy 8's
+  - Voting
+  - Solution Sketch
+- Decide
+  - Present Solution Sketch
+  - Assumptions
+  - Questions
+  - Review and Vote
+  - Select a Direction
+  - Decision Matrix
+- Prototype
+  - Storyboard
+  - Assign Tasks
+  - Prototype higher fidelity
+- Validate
+  - Usability Study
+  - Stakeholder Review
+  - Technical Review
+  - Recap
+  - Next Steps
