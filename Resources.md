@@ -12,3 +12,4 @@ I found these resources handy:
 - [Crew blog](https://crew.co/blog/)
 - [Google Ventures Design Sprint](http://www.gv.com/sprint/)
 - [speaking.io](https://speaking.io/)
+- [designmadeforyou.com](http://www.designmadeforyou.com/downloads/index.html)
