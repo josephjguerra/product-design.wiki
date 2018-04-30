@@ -13,3 +13,4 @@ I found these resources handy:
 - [Google Ventures Design Sprint](http://www.gv.com/sprint/)
 - [speaking.io](https://speaking.io/)
 - [designmadeforyou.com](http://www.designmadeforyou.com/downloads/index.html)
+- [46 PM tools](https://www.aha.io/roadmapping/guide/product-management/which-tools-do-product-managers-use)
