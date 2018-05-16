@@ -155,7 +155,9 @@ A great process for lean validating and building MVPs. No coding.
 ### The D's
 - Discover
 - Define
+- Decide
 - Design
+- Develop
 - Deliver
 - Data
 
@@ -192,3 +194,42 @@ A great process for lean validating and building MVPs. No coding.
   - Technical Review
   - Recap
   - Next Steps
+
+### [Eric Gorman](https://www.linkedin.com/in/ericjgorman) and [Design Thinkers Academy](http://www.designthinkersacademy.com/) Process 
+- Plan
+  - Framing the Challenge
+  - Stakeholder Mapping
+  - Context Mapping
+  - Project Success Factors
+  - Roadmap
+- Empathize
+  - Research Plan
+  - Observational Research
+  - Cultural Probe
+  - Interviews
+  - Research Sense Making
+  - Personas
+  - Journey Mapping
+- Reframe
+  - Identify Themes
+  - Insight to Vision
+  - How Might We Statements
+  - Choose a Focus
+- Ideate
+  - First Burst
+  - Gallery Crawl
+  - Thinking Wrong
+  - Brain Writing
+  - Idea Filtering
+- Prototype
+  - Storyboard
+  - Make a Model
+  - Act it out
+  - Flash Feedback
+  - Concept Canvas
+- Test
+  - Service Scenario
+  - Future Journey Mapping
+  - Solution Framing
+  - Concept Testing
+  - Service Blueprint
