@@ -2,6 +2,7 @@ I found these resources handy:
 
 - [52 weeks of UX](http://52weeksofux.com/)
 - [UX Recipe](https://uxrecipe.github.io/)
+- [UX Checklist](http://uxchecklist.github.io/)
 - [hanno design thinking](https://github.com/wearehanno/designthinking/wiki)
 - [UXPin blog](https://www.uxpin.com/studio/blog/)
 - [Design Kit](http://www.designkit.org/)
