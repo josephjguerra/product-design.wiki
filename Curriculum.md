@@ -32,3 +32,7 @@ These are my preferred resources. I followed this curriculum to learn front-end 
 - Design 101
 - UX Research
 - Interaction Design
+
+### [Udemy](https://www.udemy.com/)
+- 1 day MVP
+- Become a Product Manager
