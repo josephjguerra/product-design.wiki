@@ -68,7 +68,7 @@ I pick and choose from these processes, depending on the product and goals.
 - Wireframes
 - Functional Prototype
 
-### Full Product Development Process
+### Full Product Development Process from [Skookum](https://skookum.com/) [Nightshift](http://www.nightshiftc.lt/)
 This process is in a rough order. It's meant to be more cyclical, than appears the list here. Feedback gets repeated after concepts, prototypes, and development.
 - Ideation
 - Research
@@ -233,3 +233,22 @@ A great process for lean validating and building MVPs. No coding.
   - Solution Framing
   - Concept Testing
   - Service Blueprint
+
+### Waterfall
+Holy guacamole Joey?! Why are you talking waterfall? You're an agile guy... Sometimes waterfall is the right approach for certain products or features. 
+
+- Requirements
+- Design
+- Develop
+- Test
+- Deploy
+- Maintenance
+
+### Product Development Process
+- Conceive
+- Plan 
+- Develop
+- Iterate
+- Launch
+- Maintain
+- Kill
