@@ -153,12 +153,12 @@ A great process for lean validating and building MVPs. No coding.
 - Automate
 
 ### The D's
-- Discover
-- Define
+- **Discover**
+- **Define**
 - Decide
 - Design
-- Develop
-- Deliver
+- **Develop**
+- **Deliver**
 - Data
 
 ### Google [Design Sprint](https://designsprintkit.withgoogle.com/methods/)
