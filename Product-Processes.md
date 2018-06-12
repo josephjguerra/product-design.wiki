@@ -161,7 +161,35 @@ A great process for lean validating and building MVPs. No coding.
 - **Deliver**
 - Data
 
-### Google [Design Sprint](https://designsprintkit.withgoogle.com/methods/)
+### [Sprint](https://www.thesprintbook.com/) by [Jake Knapp](https://twitter.com/jakek)
+- Monday
+  - Start at the end
+    - Long-term goal
+    - List sprint questions
+  - **Map**
+    - Actors, words, arrows, goal
+  - Ask the experts
+    - Expert interviews
+    - How Might We notes 
+    - Affinity map to find themes
+    - Dot voting 
+  - Target
+    - Fine the who
+    - Find the moment
+- Tuesday
+  - Remix & improve
+  - **Sketch**
+- Wednesday
+  - **Decide**
+  - Rumble
+  - Storyboard
+- Thursday
+  - **Prototype**
+- Friday
+  - **Test**
+  - Learn
+
+### Google [Design Sprint Kit](https://designsprintkit.withgoogle.com/methods/)
 - Understand
   - How Might We (HMW)
   - Lightning Talks
