@@ -178,7 +178,13 @@ A great process for lean validating and building MVPs. No coding.
     - Find the moment
 - Tuesday
   - Remix & improve
+    - Lightning Demos (lists, demos, big ideas)
+    - Divide or Swarm
   - **Sketch**
+     - Notes
+     - Ideas
+     - Crazy 8s
+     - Solution sketch
 - Wednesday
   - **Decide**
   - Rumble
