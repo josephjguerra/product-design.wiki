@@ -174,7 +174,7 @@ A great process for lean validating and building MVPs. No coding.
     - Affinity map to find themes
     - Dot voting 
   - Target
-    - Fine the who
+    - Find the who
     - Find the moment
 - Tuesday
   - Remix & improve
