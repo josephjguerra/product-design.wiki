@@ -1,4 +1,4 @@
-I pick and choose from these processes, depending on the product and goals.
+I pick and choose from these processes, depending on the product, stage, and goals.
 
 ### [dschool](http://dschool.stanford.edu/dgift/) Design Thinking stages
 - Empathize
@@ -70,21 +70,26 @@ I pick and choose from these processes, depending on the product and goals.
 
 ### Full Product Development Process from [Skookum](https://skookum.com/) [Nightshift](http://www.nightshiftc.lt/)
 This process is in a rough order. It's meant to be more cyclical, than appears the list here. Feedback gets repeated after concepts, prototypes, and development.
+#### Discover
 - Ideation
 - Research
 - Pitch
 - Validation
+#### Design
 - Concepts
-- Feedback<br /><br />
+- Feedback
 - Product Strategy
-- Technical Strategy
 - Wireframes
 - Prototype
-- Feedback<br /><br />
+- Feedback
+#### Develop
+- Technical Strategy
 - Develop
 - Test
+#### Deliver
 - Release
-- Feedback<br /><br />
+- Feedback
+#### Data
 - Analyse
 - Repeat
 
@@ -153,47 +158,65 @@ A great process for lean validating and building MVPs. No coding.
 - Automate
 
 ### The D's
+There are **4 real D's**. I included other words that start with D also part of the product process:
 - **Discover**
-- **Define**
+- Define
 - Decide
-- Design
+- **Design**
 - **Develop**
 - **Deliver**
 - Data
 
 ### [Sprint](https://www.thesprintbook.com/) by [Jake Knapp](https://twitter.com/jakek)
-- Monday
-  - Start at the end
-    - Long-term goal
-    - List sprint questions
-  - **Map**
-    - Actors, words, arrows, goal
-  - Ask the experts
-    - Expert interviews
-    - How Might We notes 
-    - Affinity map to find themes
-    - Dot voting 
-  - Target
-    - Find the who
-    - Find the moment
-- Tuesday
-  - Remix & improve
-    - Lightning Demos (lists, demos, big ideas)
-    - Divide or Swarm
-  - **Sketch**
-     - Notes
-     - Ideas
-     - Crazy 8s
-     - Solution sketch
-- Wednesday
-  - **Decide**
-  - Rumble
-  - Storyboard
-- Thursday
-  - **Prototype**
-- Friday
-  - **Test**
-  - Learn
+#### Monday
+- Start at the end
+  - Long-term goal
+  - List sprint questions
+- **Map**
+  - Actors, words, arrows, goal
+- Ask the experts
+  - Expert interviews
+  - How Might We notes 
+  - Affinity map to find themes
+  - Dot voting 
+- Target
+  - Find the who
+  - Find the moment
+#### Tuesday
+- Remix & improve
+  - Lightning Demos (lists, demos, big ideas)
+  - Divide or Swarm
+- **Sketch**
+   - Notes
+   - Ideas
+   - Crazy 8s
+   - Solution sketch
+#### Wednesday
+- **Decide**
+  - Art museum
+  - Heat map
+  - Speed critique 
+  - Straw poll
+  - Honest decisions (decider)
+  - Supervote
+- Rumble
+  - Rumble or all-in-one
+  - Note-and-Vote
+- Storyboard
+  - Opening scene
+  - 10-15 grid squares
+#### Thursday
+- **Prototype**
+  - Fake it 
+  - Prototype mindset (just enough / temp simulation)
+  - Goldilocks quality (just enough for real reactions)
+  - Pick the right tools
+  - Divide and conquer roles (maker, stitcher, writer, asset collector, interviewer)
+  - Stitch it together
+  - Trial run
+#### Friday
+- **Test**
+- Learn
 
 ### Google [Design Sprint Kit](https://designsprintkit.withgoogle.com/methods/)
 - Understand
