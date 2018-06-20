@@ -309,3 +309,12 @@ Holy guacamole Joey?! Why are you talking waterfall? You're an agile guy... Some
 - Launch
 - Maintain
 - Kill
+
+### [Product Design Framework](https://productdesigninterview.com/) by [Artiom Dashinsky](http://dashinsky.com/)
+- Why - understand the goal
+- Who - define the user
+- When and Where - understand user's context and needs
+- What - list ideas
+- What - prioritize and choose with impact / effort matrix
+- What - solve with storyboard, tasks, sketches
+- How - measure success
