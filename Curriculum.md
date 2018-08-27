@@ -16,10 +16,10 @@ These are my preferred resources. I followed this curriculum to learn front-end 
 
 ### [Codecademy](https://www.codecademy.com)
 - Make a Website
-- Make an Interactive website
-- HTML + CSS
-- jQuery
-- JavaScript
+- Learn HTML 
+- Learn CSS
+- Intro to jQuery
+- Intro to JavaScript
 - Learn Command Line
 
 ### [Code School](https://www.codeschool.com/)
