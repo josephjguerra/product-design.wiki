@@ -10,15 +10,6 @@ Tweet me [@josephjguerra](https://twitter.com/josephjguerra) to talk about it.
 
 When I say design, I mean design as a problem solving method. I mean design strategy, design thinking, user research, user experience, product management, and technical team leadership. I also mean graphic and aesthetic design, but those interest me less. 
 
-I like to combine learning design with front-end web development. Knowing some HTML, CSS, JavaScript, and various frameworks serves me two purposes. First, it allows me to bring my ideas and prototypes to life. More importantly, it helps me work with technical teams, understand their realm, and sometimes contribute. 
+I like to combine learning design with basic front-end web development. Knowing some HTML, CSS, JavaScript, and various frameworks serves two purposes. First, it allows me to bring my ideas and prototypes to life. More importantly, it helps me work with technical teams and understand their realm. 
 
-I'm on various teams who build digital (and physical) products. Most for small businesses and the local community. I still have plenty to learn. This is the place to capture that progress.
-
-## Ideas (contents and backlog)
-- curriculum
-- resources, links, articles, blogs
-- methods
-- processes
-- books read
-- team projects
-- preferred tools
+I'm on various teams who build digital (and physical) products. Most for small businesses and the local community. Sometimes big enterprises too. I still have plenty to learn. This is the place to capture that progress.
