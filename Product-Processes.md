@@ -318,3 +318,13 @@ Holy guacamole Joey?! Why are you talking waterfall? You're an agile guy... Some
 - What - prioritize and choose with impact / effort matrix
 - What - solve with storyboard, tasks, sketches
 - How - measure success
+
+### [The Product Handbook](https://www.productschool.com/product-management-book/) by [Josh Anon](http://www.joshanon.com/) with [Carlos González de Villaumbrosia](https://twitter.com/villaumbrosia)
+- Understand
+- Hypothesize
+- Validate
+- Execute
+- Design
+- Engineer
+- Market
+- Succeed
