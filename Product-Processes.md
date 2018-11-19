@@ -166,6 +166,7 @@ There are **4 real D's**. I included other words that start with D also part of 
 - **Develop**
 - **Deliver**
 - Data
+- Death
 
 ### [Sprint](https://www.thesprintbook.com/) by [Jake Knapp](https://twitter.com/jakek)
 #### Monday
