@@ -11,7 +11,6 @@ These are my preferred resources. I followed this curriculum to learn front-end 
 - Scrum Basics
 - Sketch Basics
 - How to Make a Website
-- CSS Basics
 - Git Basics
 
 ### [Codecademy](https://www.codecademy.com)
