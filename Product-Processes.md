@@ -352,3 +352,15 @@ Holy guacamole Joey?! Why are you talking waterfall? You're an agile guy... Some
   - Circuit breaker
   - Decide When to Stop
   - Cool-down
+
+### Joe G's [10 D's of product](https://twitter.com/josephjguerra/status/1142049417807241216) - my very own 😉 
+1. 💡 Discover
+1. 📝 Define
+1. 🎯 Decide
+1. 🎨 Design
+1. ⌨️  Develop
+1. 🛳️ Deliver
+1. 📣 Disseminate
+1. 📊 Data
+1. 🔀 Detour
+1. 💀 Death
