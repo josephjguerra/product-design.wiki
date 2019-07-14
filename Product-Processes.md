@@ -329,3 +329,26 @@ Holy guacamole Joey?! Why are you talking waterfall? You're an agile guy... Some
 - Engineer
 - Market
 - Succeed
+
+### [Shape Up](https://basecamp.com/shapeup) by [Ryan Singer](https://twitter.com/rjs)
+- Idea
+  - Raw idea
+  - New request
+- Shape
+  - Set appetite
+  - Narrow problem
+  - Outline solution
+  - Remove rabbit holes
+  - Write pitch
+- Bet
+  - Choose pitch
+  - Commit resources
+- Build
+  - Scope
+  - Build vertically
+  - Report hill chart progress
+- Ship
+  - Scope hammer
+  - Circuit breaker
+  - Decide When to Stop
+  - Cool-down
