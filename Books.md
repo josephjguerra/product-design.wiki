@@ -1,11 +1,12 @@
 Here are books that have helped me with design. I found the **bolded books most worthwhile**.
 
-#### Design Thinking
+#### Product Design
 - **Sprint**
-- The Achievement Habit
 - Problem Solving 101
 - Six Thinking Hats
 - The Lean Startup
+- Shape Up
+- UX Bites
 
 #### Entrepreneurship
 - Getting Real
@@ -27,8 +28,10 @@ Here are books that have helped me with design. I found the **bolded books most 
 
 #### Philosophy
 - Tao Te Ching
-- **The Tao of Pooh**
-- The Life-Changing Magic of Tidying Up
+- The Tao of Pooh
+- **Simple and Usable**
+- Ignore Everyone
+- The Achievement Habit
 
 #### Drawing
 - The Sketchnote Handbook
