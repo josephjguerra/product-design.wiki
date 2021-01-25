@@ -158,15 +158,17 @@ A great process for lean validating and building MVPs. No coding.
 - Automate
 
 ### The D's
-There are **4 real D's**. I included other words that start with D also part of the product process:
-- **Discover**
-- Define
-- Decide
-- **Design**
-- **Develop**
-- **Deliver**
-- Data
-- Death
+There are **4 real D's**. I included other words (and emoji) that start with D also part of the product process:
+- 💡 **Discover**
+- 📝 Define
+- 🎯 Decide
+- 🎨 **Design**
+- ⌨️ **Develop**
+- 🛳️ **Deliver**
+- 📣 Disseminate
+- 📊 Data
+- 🔀 Detour
+- 💀 Death
 
 ### [Sprint](https://www.thesprintbook.com/) by [Jake Knapp](https://twitter.com/jakek)
 #### Monday
